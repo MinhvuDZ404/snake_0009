@@ -1,0 +1,16 @@
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.js
+*.wasm
+*.wasm.map
+.DS_Store
+node_modules/
+dist/
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
